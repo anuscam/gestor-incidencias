@@ -17,12 +17,18 @@ public class PrimaryController {
         String usuario = txtUsuario.getText();
         String password = txtPassword.getText();
 
-        // Actualizado con tus nuevas credenciales
+        // Credenciales solicitadas: isst / isst
         if (usuario.equals("isst") && password.equals("isst")) {
-            System.out.println("¡Acceso concedido para el equipo ISST!");
+            System.out.println("Login correcto - Accediendo al panel");
             App.setRoot("secondary");
         } else {
-            lblMensaje.setText("Usuario o contraseña incorrectos");
+            lblMensaje.setText("Credenciales inválidas. Use isst/isst");
         }
+    }
+
+    @FXML
+    private void handleNoDisponible() {
+        lblMensaje.setText("Función 'Crear Usuario' no disponible (Sin Base de Datos)");
+        lblMensaje.setStyle("-fx-text-fill: #3498db;"); // Cambiamos a azul para aviso informativo
     }
 }
