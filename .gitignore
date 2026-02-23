@@ -1,0 +1,14 @@
+# Archivos de compilación
+target/
+*.class
+
+# Configuración de VS Code y Java
+.settings/
+.project
+.classpath
+.factorypath
+.vscode/
+
+# Otros
+*.log
+.DS_Store

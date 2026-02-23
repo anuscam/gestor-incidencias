@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="20.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="giuisst.SecondaryController">
+    <children>
+        <Label text="Panel de Gestión de Incidencias" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+        
+        <VBox spacing="10.0" style="-fx-background-color: #eeeeee; -fx-padding: 15; -fx-background-radius: 10;">
+            <children>
+                <Label text="Nueva Incidencia" style="-fx-font-weight: bold;" />
+                <TextField fx:id="txtTitulo" promptText="Título (ej: Bache en la calzada)" />
+                <TextArea fx:id="txtDescripcion" prefHeight="60.0" promptText="Descripción de la incidencia..." />
+                <Button text="Registrar Incidencia" onAction="#handleRegistrar" style="-fx-background-color: #2196F3; -fx-text-fill: white;" />
+            </children>
+        </VBox>
+
+        <VBox spacing="5.0" VBox.vgrow="ALWAYS">
+            <children>
+                <Label text="Historial de Incidencias:" style="-fx-font-weight: bold;" />
+                <ListView fx:id="listaIncidencias" VBox.vgrow="ALWAYS" />
+            </children>
+        </VBox>
+
+        <Button text="Cerrar Sesión" onAction="#switchToPrimary" style="-fx-background-color: #f44336; -fx-text-fill: white;" />
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+</VBox>
