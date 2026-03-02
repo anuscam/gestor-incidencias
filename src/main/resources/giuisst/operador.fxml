@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="giuisst.OperadorController"
+      spacing="14" alignment="CENTER"
+      style="-fx-padding: 40; -fx-background-color: #f4f6fa;">
+
+    <Label fx:id="lblBienvenida"
+           style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #f59e0b;"/>
+
+    <Label text="Gestión de incidencias entrantes"
+           style="-fx-font-size: 13px; -fx-text-fill: #888;"/>
+
+    <Separator style="-fx-padding: 6 0;"/>
+
+    <Button text="✅  Validar incidencia"       onAction="#validarIncidencia"
+            prefWidth="260" style="-fx-background-color: #f59e0b; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="🏷️  Clasificar incidencia"    onAction="#clasificarIncidencia"
+            prefWidth="260" style="-fx-background-color: #f59e0b; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="🔼  Asignar prioridad"        onAction="#asignarPrioridad"
+            prefWidth="260" style="-fx-background-color: #f59e0b; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="👷  Asignar equipo técnico"   onAction="#asignarEquipo"
+            prefWidth="260" style="-fx-background-color: #f59e0b; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="🔒  Cerrar incidencia"        onAction="#cerrarIncidencia"
+            prefWidth="260" style="-fx-background-color: #f59e0b; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+
+    <Separator style="-fx-padding: 6 0;"/>
+
+    <Button text="← Cerrar sesión"             onAction="#handleLogout"
+            prefWidth="260" style="-fx-background-color: #e2e8f0; -fx-text-fill: #555; -fx-font-size: 12px; -fx-padding: 8 20; -fx-background-radius: 8;"/>
+</VBox>

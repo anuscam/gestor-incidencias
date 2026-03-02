@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="giuisst.AdminController"
+      spacing="14" alignment="CENTER"
+      style="-fx-padding: 40; -fx-background-color: #f4f6fa;">
+
+    <Label fx:id="lblBienvenida"
+           style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #ef4444;"/>
+
+    <Label text="Configuración general del sistema"
+           style="-fx-font-size: 13px; -fx-text-fill: #888;"/>
+
+    <Separator style="-fx-padding: 6 0;"/>
+
+    <Button text="🗂️  Gestionar categorías"      onAction="#gestionarCategorias"
+            prefWidth="260" style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="🔼  Gestionar prioridades"     onAction="#gestionarPrioridades"
+            prefWidth="260" style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+    <Button text="👷  Gestionar equipos"         onAction="#gestionarEquipos"
+            prefWidth="260" style="-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 10 20; -fx-background-radius: 8;"/>
+
+    <Separator style="-fx-padding: 6 0;"/>
+
+    <Button text="← Cerrar sesión"              onAction="#handleLogout"
+            prefWidth="260" style="-fx-background-color: #e2e8f0; -fx-text-fill: #555; -fx-font-size: 12px; -fx-padding: 8 20; -fx-background-radius: 8;"/>
+</VBox>
